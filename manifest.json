@@ -1,0 +1,16 @@
+{
+  "name": "CleanAuto152 — химчистка",
+  "short_name": "CleanAuto152",
+  "description": "Выездная химчистка мебели и авто в Нижнем Новгороде.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120807",
+  "theme_color": "#e8432e",
+  "lang": "ru",
+  "icons": [
+    { "src": "icon-192.png.PNG", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png.PNG", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
